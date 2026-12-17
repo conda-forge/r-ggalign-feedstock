@@ -3,7 +3,7 @@
 
 package:
   name: r-ggalign
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 34b1b37793e3aea0ab9cf70cee07f950dea6183b9fd3bff8bb16ae8f1d04a4d9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
